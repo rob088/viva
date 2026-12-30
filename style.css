@@ -226,3 +226,5 @@ html{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
  .n2{left:77%;top:77%}
  .n3{left:22%;top:77%}
 }
+.legal h1{overflow-wrap:anywhere;hyphens:auto}
+@media(max-width:540px){.legal h1{font-size:2.55rem}}
